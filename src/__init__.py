@@ -1,0 +1,1 @@
+"""YOLO ONNX assessment package."""
