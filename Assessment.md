@@ -13,8 +13,8 @@ You will receive two files:
 
 | # | Milestone | Status |
 |---|-----------|--------|
-| 1 | Run PyTorch inference on `image.png` | ☐ |
-| 2 | Convert `yolo11n.pt` to ONNX and validate | ☐ |
+| 1 | Run PyTorch inference on `image.png` | ✅ |
+| 2 | Convert `yolo11n.pt` to ONNX and validate | ✅ |
 | 3 | Run ONNX inference on `image.png` | ☐ |
 | 4 | Record video walkthrough with audio | ☐ |
 
@@ -25,14 +25,6 @@ You will receive two files:
 ### Milestone 1: Environment Setup
 
 - [ ] Create a fresh development environment (Python venv or Docker)
-- [ ] Install required libraries: `torch`, `onnx`, `onnxruntime`, etc.
-- [ ] Confirm PyTorch model and ONNX conversion tools work
-
-**Required:** Use AI-assisted tools (Cursor Pro, Windsurf, etc.) and explain in your video how you used them.
-
-> 📎 [Coding Guidelines Video](https://www.youtube.com/watch?v=faPSZV5XwyI)
-
----
 
 ### Milestone 2: PyTorch Inference
 
