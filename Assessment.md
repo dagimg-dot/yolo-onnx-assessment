@@ -15,7 +15,7 @@ You will receive two files:
 |---|-----------|--------|
 | 1 | Run PyTorch inference on `image.png` | ✅ |
 | 2 | Convert `yolo11n.pt` to ONNX and validate | ✅ |
-| 3 | Run ONNX inference on `image.png` | ☐ |
+| 3 | Run ONNX inference on `image.png` | ✅ |
 | 4 | Record video walkthrough with audio | ☐ |
 
 ---
@@ -24,13 +24,13 @@ You will receive two files:
 
 ### Milestone 1: Environment Setup
 
-- [ ] Create a fresh development environment (Python venv or Docker)
+- [x] Create a fresh development environment (Python venv or Docker)
 
 ### Milestone 2: PyTorch Inference
 
-- [ ] Load `yolo11n.pt` in PyTorch
-- [ ] Run inference on `image.png`
-- [ ] Output results:
+- [x] Load `yolo11n.pt` in PyTorch
+- [x] Run inference on `image.png`
+- [x] Output results:
   - Bounding box coordinates
   - Labels
   - Labeled output image showing detections
@@ -39,15 +39,15 @@ You will receive two files:
 
 ### Milestone 3: Model Conversion to ONNX
 
-- [ ] Convert `yolo11n.pt` from PyTorch to ONNX
-- [ ] Validate the ONNX model by running inference in your environment
+- [x] Convert `yolo11n.pt` from PyTorch to ONNX
+- [x] Validate the ONNX model by running inference in your environment
 
 ---
 
 ### Milestone 4: ONNX Inference
 
-- [ ] Run inference on `image.png` using the ONNX model
-- [ ] Output results in human-readable format:
+- [x] Run inference on `image.png` using the ONNX model
+- [x] Output results in human-readable format:
   - Console logs
   - Bounding box overlays
   - Or similar visualization
