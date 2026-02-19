@@ -56,9 +56,9 @@ You will receive two files:
 
 ### Milestone 5 (Optional): IoU Comparison
 
-- [ ] Visualize and compare PyTorch vs ONNX predictions
-- [ ] Include IoU comparison or chart to show alignment of detections
-- [ ] Document any discrepancies between outputs
+- [x] Visualize and compare PyTorch vs ONNX predictions
+- [x] Include IoU comparison or chart to show alignment of detections
+- [x] Document any discrepancies between outputs
 
 ---
 
